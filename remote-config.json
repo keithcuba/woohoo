@@ -1,0 +1,11 @@
+{
+  "_readme": "Host this file and set TSAB_CONFIG_URL in src/shared.js. Every field is optional; invalid values are ignored. See README.md.",
+  "configVersion": 1,
+  "adMarkers": ["stitched"],
+  "patHash": "ed230aa1e33e07eebb8928504583da78a5173989fadfb1ac94be06a04f3cdbe9",
+  "clientId": "kimne78kx3ncx6brgo4mv6wki5h1ko",
+  "backupPlayerTypes": ["embed", "popout", "autoplay"],
+  "forcePlayerType": "popout",
+  "killSwitch": false,
+  "notice": ""
+}

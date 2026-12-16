@@ -1,6 +1,6 @@
 {
   "_readme": "Host this file and set TSAB_CONFIG_URL in src/shared.js. Every field is optional; invalid values are ignored. See README.md.",
-  "configVersion": 2,
+  "configVersion": 3,
   "adMarkers": [
     "stitched"
   ],
@@ -9,12 +9,16 @@
   "backupPlayerTypes": [
     "site",
     "site-ios",
+    "site-android",
+    "site-ps4",
     "channel_home_live",
     "dashboard",
     "popout",
     "mobile_web",
     "embed",
-    "autoplay"
+    "autoplay",
+    "picture-by-picture",
+    "picture-by-picture-android"
   ],
   "forcePlayerType": "popout",
   "killSwitch": false,
